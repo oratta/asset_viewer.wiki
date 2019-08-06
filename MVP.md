@@ -5,11 +5,83 @@
 ### ポートフォリオ表示画面
 
 <img width="566" alt="ポートフォリオ表示画面" src="https://user-images.githubusercontent.com/622530/61783494-db30e500-ae42-11e9-8424-99f06e208ab7.png">
+<pre>
+【SectionPortfolioView】
+[get]
+↓
+├ asset_samary_mount
+└ sections[]
+　├ name
+　└ categorys[]:
+　　├ name
+　　└ current_info
+　　　├ value
+　　　└ ratio
+　　└ goal_info
+　　　├ value
+　　　└ ratio
+</pre>
+
 
 ### 分類入力画面
 
 <img width="564" alt="分類入力画面" src="https://user-images.githubusercontent.com/622530/61783624-16331880-ae43-11e9-887e-c227dc92e403.png">
 
+<pre>
+【AssetCategorizeView】
+[get]
+↓
+├ categorySelectList[]
+　├ position
+　├ [val->data]
+　└ visableCondition=[pisition->val] #visable　
+├ asset[] : Asset
+　├ name
+　├ categoryInfo = [position->val]
+　└ value
+【PortfolioCategorizeAPI】
+[post]:{asset_id:{category_ids}, asset_id:{category_ids}}
+↓
+200 : O.K
+</pre>
+
 ### 理想入力画面
 
 <img width="426" alt="理想入力画面" src="https://user-images.githubusercontent.com/622530/61783583-061b3900-ae43-11e9-96b0-ad64e6a99f55.png">
+
+<pre>
+【GoalSettingView】
+[get]
+↓
+sections[]
+├ name
+├ current_info
+　├ value
+　└ ratio
+└ goal_info
+　├ value
+　└ ratio
+
+【GoalSettingApi】
+[post]:{{category_id, goal_ratio}, {category_id, goal_ratio}}
+↓
+200 : O.K
+</pre>
+
+## データ定義
+
+AssetCategory
+* domain #一番最初の親
+* parent_id #isOtherの場合parentになれない, =0の場合Sectionである
+* name
+* goal_ratio #isOtherの場合直接編集できない
+* current_val #hasChild=trueの場合直接編集できない
+* hasChild
+* isOther #その他
+* - goal_val : parent->current_val * this->goal_ratio
+* - current_ratio : this->current_val / parent->currnt_val
+
+Asset
+* category_ids #アサインされているカテゴリー
+* name
+* val #金額
