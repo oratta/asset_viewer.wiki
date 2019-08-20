@@ -70,18 +70,23 @@ sections[]
 
 ## データ定義
 
-AssetCategory
-* domain #一番最初の親
-* parent_id #isOtherの場合parentになれない, =0の場合Sectionである
-* name
-* goal_ratio #isOtherの場合直接編集できない
-* current_val #hasChild=trueの場合直接編集できない
-* hasChild
-* isOther #その他
-* - goal_val : parent->current_val * this->goal_ratio
-* - current_ratio : this->current_val / parent->currnt_val
+<pre>
+・AssetCategory
+　+ section_id #一番最初の親
+　+ parent_id #isOtherの場合parentになれない, =0の場合Sectionである
+　+ name
+　+ is_other #その他
+　+ has_child
+・UserAssetCategory
+　+ asset_category_id
+　+ asset_id
+　+ goal_ratio #isOtherの場合直接編集できない
+　+ current_val #hasChild=trueの場合直接編集できない
+　- goal_val : parent->current_val * this->goal_ratio
+　- current_ratio : this->current_val / parent->currnt_val
+・UserAsset
+　+ user_asset_category_ids #アサインされているカテゴリー
+　+ name
+　+ val #金額
+</pre>
 
-Asset
-* category_ids #アサインされているカテゴリー
-* name
-* val #金額
