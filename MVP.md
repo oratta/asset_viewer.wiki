@@ -73,9 +73,8 @@ sections[]
 <pre>
 ・AssetCategory
 　+ section_id #一番最初の親
-　+ parent_id #isOtherの場合parentになれない, =this.idの場合Sectionである
+　+ parent_id # =this.idの場合Sectionである
 　+ name
-　+ is_other #その他
 　+ has_child
 ・UserAssetCategory
 　+ asset_category_id
