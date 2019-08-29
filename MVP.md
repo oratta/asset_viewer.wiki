@@ -70,6 +70,8 @@ sections[]
 
 ## データ定義
 
+![image](https://user-images.githubusercontent.com/622530/63926623-1c8e6300-ca87-11e9-8f37-64d12ce7d7d8.png)
+
 <pre>
 ・AssetCategory
 　+ section_id #一番最初の親
@@ -78,15 +80,16 @@ sections[]
 　+ has_child
 ・UserAssetCategory
 　+ asset_category_id
-　+ asset_id
+　+ user_id
 　+ goal_ratio #isOtherの場合直接編集できない
 　+ current_val #hasChild=trueの場合直接編集できない
 　- goal_val : parent->current_val * this->goal_ratio
 　- current_ratio : this->current_val / parent->currnt_val
 ・UserAsset
-　+ user_asset_category_ids #アサインされているカテゴリー
+　+ user_id
 　+ name
 　+ val #金額
+・UserAsset_UserAssetCategory
 </pre>
 
 ## 見積もり
