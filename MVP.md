@@ -10,16 +10,16 @@
 [get]
 ↓
 ├ asset_samary_mount
-└ sections[]
+└ categoryes[]
 　├ name
-　└ categorys[]:
-　　├ name
-　　└ current_info
-　　　├ value
-　　　└ ratio
-　　└ goal_info
-　　　├ value
-　　　└ ratio
+　└ current_info
+　　├ value
+　　└ ratio
+　└ goal_info
+　　├ value
+　　└ ratio
+　└ categorys[]
+　　...
 </pre>
 
 
