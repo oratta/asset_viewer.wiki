@@ -9,7 +9,6 @@
 【SectionPortfolioView】
 [get]
 ↓
-├ asset_samary_mount
 └ categoryes[]
 　├ name
 　└ current_info
