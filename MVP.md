@@ -14,10 +14,10 @@
 　├ name
 　└ current_info
 　　├ value
-　　└ ratio
+　　└ rate
 　└ goal_info
 　　├ value
-　　└ ratio
+　　└ rate
 　└ categorys[]
 　　...
 </pre>
@@ -57,13 +57,13 @@ sections[]
 ├ name
 ├ current_info
 　├ value
-　└ ratio
+　└ rate
 └ goal_info
 　├ value
-　└ ratio
+　└ rate
 
 【GoalSettingApi】
-[post]:{{category_id, goal_ratio}, {category_id, goal_ratio}}
+[post]:{{category_id, goal_rate}, {category_id, goal_rate}}
 ↓
 200 : O.K
 </pre>
@@ -81,10 +81,10 @@ sections[]
 ・UserAssetCategory
 　+ asset_category_id
 　+ user_id
-　+ goal_ratio #isOtherの場合直接編集できない
+　+ goal_rate #isOtherの場合直接編集できない
 　+ current_val #hasChild=trueの場合直接編集できない
-　- goal_val : parent->current_val * this->goal_ratio
-　- current_ratio : this->current_val / parent->currnt_val
+　- goal_val : parent->current_val * this->goal_rate
+　- current_rate : this->current_val / parent->currnt_val
 ・UserAsset
 　+ user_id
 　+ name
