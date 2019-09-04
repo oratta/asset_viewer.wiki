@@ -4,7 +4,12 @@
 
 ### ポートフォリオ表示画面
 
+#### 全体
 <img width="566" alt="ポートフォリオ表示画面" src="https://user-images.githubusercontent.com/622530/61783494-db30e500-ae42-11e9-8424-99f06e208ab7.png">
+
+#### タブ内
+![image](https://user-images.githubusercontent.com/622530/64218555-1c65eb80-cefd-11e9-92fe-95bf2368783a.png)
+
 <pre>
 【SectionPortfolioView】
 [get]
