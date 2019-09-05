@@ -36,12 +36,11 @@
 [get]
 ↓
 ├ categorySelectList[]
-　├ position
-　├ [val->data]
-　└ visableCondition=[pisition->val] #visable　
-├ asset[] : Asset
+　├ sectin[]
+　　└ [category_id->name] # names ex. その他→その他→ドル, ドル
+└ asset[] : Asset
 　├ name
-　├ categoryInfo = [position->val]
+　├ categoryInfo = [section->category_id]
 　└ value
 【PortfolioCategorizeAPI】
 [post]:{asset_id:{category_ids}, asset_id:{category_ids}}
