@@ -35,12 +35,12 @@
 【AssetCategorizeView】
 [get]
 ↓
-├ categorySelectList[]
-　├ sectin[]
+├ sectionInfo[]
+　├ section[]
 　　└ [category_id->name] # names ex. その他→その他→ドル, ドル
-└ asset[] : Asset
+└ userAssetList[] : Asset
 　├ name
-　├ categoryInfo = [section->category_id]
+　├ categories = [section->category_id]
 　└ value
 【PortfolioCategorizeAPI】
 [post]:{asset_id:{category_ids}, asset_id:{category_ids}}
