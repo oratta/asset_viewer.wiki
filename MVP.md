@@ -43,7 +43,8 @@
 　├ categories = [section->category_id]
 　└ value
 【PortfolioCategorizeAPI】
-[post]:{asset_id:{category_ids}, asset_id:{category_ids}}
+[post]:{asset_id-sectin_id:category_id,,,}  
+※ asset_idとsection_idは-で文字列連結
 ↓
 200 : O.K
 </pre>
